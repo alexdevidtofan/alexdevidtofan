@@ -38,6 +38,10 @@ Busco un puesto junior en datos, BI, IA o desarrollo.
 
 ### Proyectos destacados
 
+**[ventas-online-powerbi](https://github.com/alexdevidtofan/ventas-online-powerbi)**<br>
+Más de un millón de líneas de factura reales: cuánto crece la tienda, de quién depende y cuánto se cancela.<br>
+Python, SQL y Power BI. Proyecto personal con datos públicos.
+
 **[prediccion-compra-python](https://github.com/alexdevidtofan/prediccion-compra-python)**<br>
 Predice si un cliente comprará y compara cuatro modelos, con sus límites explicados.<br>
 Python, pandas y scikit-learn. Caso académico del máster.
@@ -61,8 +65,10 @@ Java. Caso académico de FP DAM.
 ### Más proyectos
 
 - **[modelos-regresion-r](https://github.com/alexdevidtofan/modelos-regresion-r)**: regresión lineal, árbol y red neuronal frente a los mismos datos. Caso académico del máster.
+- **[acciones-apple-python](https://github.com/alexdevidtofan/acciones-apple-python)**: rentabilidad por año y mayor caída de la acción de Apple entre 2019 y 2023. Ejercicio de práctica.
 - **[gestor-tareas-python](https://github.com/alexdevidtofan/gestor-tareas-python)**: lista de tareas de consola que se guarda en JSON. Caso académico del máster.
 - **[ejercicios-dam](https://github.com/alexdevidtofan/ejercicios-dam)**: ejercicios de Java, SQL y Python ordenados por tema. FP DAM.
+- **[prompts-claude](https://github.com/alexdevidtofan/prompts-claude)**: selección corta de prompts para programar, analizar y estudiar.
 
 ### Contacto
 

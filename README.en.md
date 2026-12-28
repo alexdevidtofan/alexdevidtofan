@@ -38,6 +38,10 @@ I am looking for a junior role in data, BI, AI or software development.
 
 ### Featured projects
 
+**[ventas-online-powerbi](https://github.com/alexdevidtofan/ventas-online-powerbi)**<br>
+More than a million real invoice lines: how much the shop grows, who it depends on and how much is cancelled.<br>
+Python, SQL and Power BI. Personal project with public data.
+
 **[prediccion-compra-python](https://github.com/alexdevidtofan/prediccion-compra-python)**<br>
 Predicts whether a customer will buy and compares four models, with their limits explained.<br>
 Python, pandas and scikit-learn. Coursework for my master's.
@@ -61,8 +65,10 @@ Java. Coursework for my vocational degree.
 ### More projects
 
 - **[modelos-regresion-r](https://github.com/alexdevidtofan/modelos-regresion-r)**: linear regression, decision tree and neural network on the same data. Coursework for my master's.
+- **[acciones-apple-python](https://github.com/alexdevidtofan/acciones-apple-python)**: yearly return and largest drop of Apple's stock between 2019 and 2023. Practice exercise.
 - **[gestor-tareas-python](https://github.com/alexdevidtofan/gestor-tareas-python)**: console to-do list saved as JSON. Coursework for my master's.
 - **[ejercicios-dam](https://github.com/alexdevidtofan/ejercicios-dam)**: Java, SQL and Python exercises sorted by topic. Vocational degree.
+- **[prompts-claude](https://github.com/alexdevidtofan/prompts-claude)**: a short set of prompts for coding, analysis and study.
 
 ### Contact
 
