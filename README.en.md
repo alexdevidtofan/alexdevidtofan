@@ -1,0 +1,55 @@
+<div align="right"><a href="README.md">Español</a> · English</div>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-en-dark.svg">
+    <img src="assets/header-en-light.svg" width="600" alt="Alex Devid Tofan. Data, BI and development">
+  </picture>
+</p>
+
+<p align="center">
+  Murcia, Spain · Open to work<br>
+  <a href="https://www.linkedin.com/in/alex-devid-tofan">LinkedIn</a> · <a href="mailto:deividtofan2003@gmail.com">Email</a>
+</p>
+
+<br>
+
+### About me
+
+My background is in accounting and business information systems, with a double degree from ASE Bucharest.
+I like working where a company's numbers meet the code that makes sense of them.
+I am looking for a junior role in data, BI, AI or software development.
+
+### Currently studying
+
+- **Master's in Big Data and Artificial Intelligence**, IEP (in progress)
+- **Vocational degree in Cross-Platform Application Development (DAM)** (in progress)
+
+### Technologies
+
+**Data**<br>
+![SQL](assets/badges/sql.svg) ![Power BI](assets/badges/power-bi.svg) ![Tableau](assets/badges/tableau.svg) ![MongoDB](assets/badges/mongodb.svg)
+
+**Programming**<br>
+![Python](assets/badges/python.svg) ![Java](assets/badges/java.svg) ![HTML and CSS](assets/badges/html-css.svg)
+
+**Tools**<br>
+![Git](assets/badges/git.svg) ![Linux](assets/badges/linux.svg)
+
+### Featured projects
+
+**[prediccion-compra-python](https://github.com/alexdevidtofan/prediccion-compra-python)**<br>
+Predicts whether a customer will buy and compares four models, with their limits explained.<br>
+Python, pandas and scikit-learn. Coursework for my master's.
+
+**[disney-powerbi-tableau](https://github.com/alexdevidtofan/disney-powerbi-tableau)**<br>
+Which genres earned Disney the most, and how inflation changes the answer.<br>
+Power BI, Power Query and Tableau. Coursework for my master's.
+
+**[java-buscaminas](https://github.com/alexdevidtofan/java-buscaminas)**<br>
+Console Minesweeper organised into methods.<br>
+Java. Coursework for my vocational degree.
+
+### Contact
+
+Write to me at [deividtofan2003@gmail.com](mailto:deividtofan2003@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/alex-devid-tofan).

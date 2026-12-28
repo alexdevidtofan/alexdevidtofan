@@ -1,0 +1,55 @@
+<div align="right">Español · <a href="README.en.md">English</a></div>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-es-dark.svg">
+    <img src="assets/header-es-light.svg" width="600" alt="Alex Devid Tofan. Datos, BI y desarrollo">
+  </picture>
+</p>
+
+<p align="center">
+  Murcia, España · Disponible para trabajar<br>
+  <a href="https://www.linkedin.com/in/alex-devid-tofan">LinkedIn</a> · <a href="mailto:deividtofan2003@gmail.com">Email</a>
+</p>
+
+<br>
+
+### Sobre mí
+
+Vengo de la contabilidad y la informática de gestión, con una doble titulación por la ASE de Bucarest.
+Me interesa el punto donde se juntan los números de una empresa y el código que los ordena.
+Busco un puesto junior en datos, BI, IA o desarrollo.
+
+### Qué estoy estudiando
+
+- **Máster en Big Data e Inteligencia Artificial**, IEP (en curso)
+- **FP de Desarrollo de Aplicaciones Multiplataforma (DAM)** (en curso)
+
+### Tecnologías
+
+**Datos**<br>
+![SQL](assets/badges/sql.svg) ![Power BI](assets/badges/power-bi.svg) ![Tableau](assets/badges/tableau.svg) ![MongoDB](assets/badges/mongodb.svg)
+
+**Programación**<br>
+![Python](assets/badges/python.svg) ![Java](assets/badges/java.svg) ![HTML y CSS](assets/badges/html-css.svg)
+
+**Herramientas**<br>
+![Git](assets/badges/git.svg) ![Linux](assets/badges/linux.svg)
+
+### Proyectos destacados
+
+**[prediccion-compra-python](https://github.com/alexdevidtofan/prediccion-compra-python)**<br>
+Predice si un cliente comprará y compara cuatro modelos, con sus límites explicados.<br>
+Python, pandas y scikit-learn. Caso académico del máster.
+
+**[disney-powerbi-tableau](https://github.com/alexdevidtofan/disney-powerbi-tableau)**<br>
+Qué géneros han dado más dinero a Disney y cuánto cambia la respuesta con la inflación.<br>
+Power BI, Power Query y Tableau. Caso académico del máster.
+
+**[java-buscaminas](https://github.com/alexdevidtofan/java-buscaminas)**<br>
+Buscaminas de consola organizado en métodos.<br>
+Java. Caso académico de FP DAM.
+
+### Contacto
+
+Escríbeme a [deividtofan2003@gmail.com](mailto:deividtofan2003@gmail.com) o por [LinkedIn](https://www.linkedin.com/in/alex-devid-tofan).
