@@ -58,6 +58,12 @@ R, nnet y ggplot2. Caso académico del máster.
 Buscaminas de consola organizado en métodos.<br>
 Java. Caso académico de FP DAM.
 
+### Más proyectos
+
+- **[modelos-regresion-r](https://github.com/alexdevidtofan/modelos-regresion-r)**: regresión lineal, árbol y red neuronal frente a los mismos datos. Caso académico del máster.
+- **[gestor-tareas-python](https://github.com/alexdevidtofan/gestor-tareas-python)**: lista de tareas de consola que se guarda en JSON. Caso académico del máster.
+- **[ejercicios-dam](https://github.com/alexdevidtofan/ejercicios-dam)**: ejercicios de Java, SQL y Python ordenados por tema. FP DAM.
+
 ### Contacto
 
 Escríbeme a [deividtofan2003@gmail.com](mailto:deividtofan2003@gmail.com) o por [LinkedIn](https://www.linkedin.com/in/alex-devid-tofan).

@@ -58,6 +58,12 @@ R, nnet and ggplot2. Coursework for my master's.
 Console Minesweeper organised into methods.<br>
 Java. Coursework for my vocational degree.
 
+### More projects
+
+- **[modelos-regresion-r](https://github.com/alexdevidtofan/modelos-regresion-r)**: linear regression, decision tree and neural network on the same data. Coursework for my master's.
+- **[gestor-tareas-python](https://github.com/alexdevidtofan/gestor-tareas-python)**: console to-do list saved as JSON. Coursework for my master's.
+- **[ejercicios-dam](https://github.com/alexdevidtofan/ejercicios-dam)**: Java, SQL and Python exercises sorted by topic. Vocational degree.
+
 ### Contact
 
 Write to me at [deividtofan2003@gmail.com](mailto:deividtofan2003@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/alex-devid-tofan).
