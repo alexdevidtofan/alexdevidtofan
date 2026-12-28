@@ -46,6 +46,10 @@ Python, pandas y scikit-learn. Caso académico del máster.
 Qué géneros han dado más dinero a Disney y cuánto cambia la respuesta con la inflación.<br>
 Power BI, Power Query y Tableau. Caso académico del máster.
 
+**[contabilidad-sql](https://github.com/alexdevidtofan/contabilidad-sql)**<br>
+La contabilidad de una empresa inventada y siete consultas: beneficio, IVA, cobros y saldo del banco.<br>
+SQL (SQLite) y Python. Proyecto personal.
+
 **[redes-neuronales-r](https://github.com/alexdevidtofan/redes-neuronales-r)**<br>
 Siete redes neuronales que separan espirales, comparadas con datos que no han visto.<br>
 R, nnet y ggplot2. Caso académico del máster.
