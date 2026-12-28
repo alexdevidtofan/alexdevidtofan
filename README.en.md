@@ -31,7 +31,7 @@ I am looking for a junior role in data, BI, AI or software development.
 ![SQL](assets/badges/sql.svg) ![Power BI](assets/badges/power-bi.svg) ![Tableau](assets/badges/tableau.svg) ![MongoDB](assets/badges/mongodb.svg)
 
 **Programming**<br>
-![Python](assets/badges/python.svg) ![Java](assets/badges/java.svg) ![HTML and CSS](assets/badges/html-css.svg)
+![Python](assets/badges/python.svg) ![R](assets/badges/r.svg) ![Java](assets/badges/java.svg) ![HTML and CSS](assets/badges/html-css.svg)
 
 **Tools**<br>
 ![Git](assets/badges/git.svg) ![Linux](assets/badges/linux.svg)
@@ -45,6 +45,10 @@ Python, pandas and scikit-learn. Coursework for my master's.
 **[disney-powerbi-tableau](https://github.com/alexdevidtofan/disney-powerbi-tableau)**<br>
 Which genres earned Disney the most, and how inflation changes the answer.<br>
 Power BI, Power Query and Tableau. Coursework for my master's.
+
+**[redes-neuronales-r](https://github.com/alexdevidtofan/redes-neuronales-r)**<br>
+Seven neural networks that separate spirals, compared on data they have not seen.<br>
+R, nnet and ggplot2. Coursework for my master's.
 
 **[java-buscaminas](https://github.com/alexdevidtofan/java-buscaminas)**<br>
 Console Minesweeper organised into methods.<br>

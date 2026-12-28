@@ -31,7 +31,7 @@ Busco un puesto junior en datos, BI, IA o desarrollo.
 ![SQL](assets/badges/sql.svg) ![Power BI](assets/badges/power-bi.svg) ![Tableau](assets/badges/tableau.svg) ![MongoDB](assets/badges/mongodb.svg)
 
 **Programación**<br>
-![Python](assets/badges/python.svg) ![Java](assets/badges/java.svg) ![HTML y CSS](assets/badges/html-css.svg)
+![Python](assets/badges/python.svg) ![R](assets/badges/r.svg) ![Java](assets/badges/java.svg) ![HTML y CSS](assets/badges/html-css.svg)
 
 **Herramientas**<br>
 ![Git](assets/badges/git.svg) ![Linux](assets/badges/linux.svg)
@@ -45,6 +45,10 @@ Python, pandas y scikit-learn. Caso académico del máster.
 **[disney-powerbi-tableau](https://github.com/alexdevidtofan/disney-powerbi-tableau)**<br>
 Qué géneros han dado más dinero a Disney y cuánto cambia la respuesta con la inflación.<br>
 Power BI, Power Query y Tableau. Caso académico del máster.
+
+**[redes-neuronales-r](https://github.com/alexdevidtofan/redes-neuronales-r)**<br>
+Siete redes neuronales que separan espirales, comparadas con datos que no han visto.<br>
+R, nnet y ggplot2. Caso académico del máster.
 
 **[java-buscaminas](https://github.com/alexdevidtofan/java-buscaminas)**<br>
 Buscaminas de consola organizado en métodos.<br>
